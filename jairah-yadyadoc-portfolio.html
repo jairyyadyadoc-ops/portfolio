@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jairah Yadyadoc - Customer Support </title>
+<meta name="description" content="Portfolio of Jairah Yadyadoc: customer support and operations professional for quotations, order processing and nationwide dispatch coordination.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F2F5F7;--surface:#FFFFFF;--ink:#13222D;--muted:#4A5B68;--line:#D3DCE2;
+  --accent:#F2B705;--on-accent:#13222D;--teal:#0B6E78;
+  --body:"Barlow",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --head:"Barlow Condensed","Arial Narrow",Impact,sans-serif;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0E1A22;--surface:#16262F;--ink:#E8EEF2;--muted:#A5B6C1;--line:#2A3D49;--teal:#5BC3CE;}}
+:root[data-theme="dark"]{--bg:#0E1A22;--surface:#16262F;--ink:#E8EEF2;--muted:#A5B6C1;--line:#2A3D49;--teal:#5BC3CE;}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--body)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--head);line-height:1.05;margin:0;letter-spacing:.2px}
+h2{font-size:clamp(30px,4.5vw,42px);margin-bottom:10px}
+h3{font-size:22px;font-weight:600}
+p{margin:0 0 12px}
+section{padding:64px 0;border-top:1px solid var(--line)}
+.sub{color:var(--muted);max-width:62ch;margin-bottom:30px}
+
+header.top{position:sticky;top:0;z-index:20;background:var(--bg);padding-top:env(safe-area-inset-top,0px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{font-family:var(--head);font-weight:700;font-size:24px;text-decoration:none}
+nav{display:flex;gap:22px;font-weight:500;font-size:16px}
+nav a{text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+@media(max-width:700px){nav a:not(.keep){display:none}}
+
+.hero{padding:56px 0 64px;border-top:0}
+.hero .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+@media(max-width:860px){.hero .grid{grid-template-columns:1fr}}
+.role{font-weight:600;color:var(--teal);margin-bottom:14px}
+h1{font-size:clamp(44px,8vw,84px);font-weight:700}
+.lead{font-size:19px;color:var(--muted);margin:22px 0 28px;max-width:56ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:13px 22px;font-weight:600;text-decoration:none;border:2px solid var(--ink);border-radius:4px}
+.btn.main{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.btn:hover{transform:translateY(-1px)}
+
+.ticket{background:var(--surface);border:1px solid var(--line);border-left:8px solid var(--accent);border-radius:6px;padding:22px 22px 8px}
+.ticket .t-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:16px}
+.ticket .t-head b{font-family:var(--head);font-size:22px}
+.ticket .t-head span{font-size:14px;color:var(--muted)}
+.steps{list-style:none;margin:0;padding:0;position:relative}
+.steps::before{content:"";position:absolute;left:11px;top:10px;bottom:34px;width:2px;background:var(--line)}
+.steps li{position:relative;padding:0 0 18px 40px}
+.steps li::before{content:"✓";position:absolute;left:0;top:1px;width:24px;height:24px;border-radius:50%;background:var(--accent);color:var(--on-accent);font-size:14px;font-weight:700;display:grid;place-items:center;animation:tick .5s both;animation-delay:calc(var(--i)*.55s + .4s)}
+.steps b{display:block;font-weight:600}
+.steps span{font-size:15px;color:var(--muted)}
+@keyframes tick{from{transform:scale(0);opacity:0}to{transform:scale(1);opacity:1}}
+@media(prefers-reduced-motion:reduce){.steps li::before{animation:none}html{scroll-behavior:auto}}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);border-radius:6px;background:var(--surface);margin-top:46px}
+.stats div{padding:20px;border-right:1px solid var(--line)}
+.stats div:last-child{border-right:0}
+.stats b{display:block;font-family:var(--head);font-size:38px;line-height:1}
+.stats span{font-size:14.5px;color:var(--muted)}
+@media(max-width:760px){.stats{grid-template-columns:1fr 1fr}.stats div:nth-child(2){border-right:0}.stats div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+
+.fit{display:grid;gap:0;border:1px solid var(--line);border-radius:6px;background:var(--surface);overflow:hidden}
+.fit .row{display:grid;grid-template-columns:.9fr 1.1fr;border-bottom:1px solid var(--line)}
+.fit .row:last-child{border-bottom:0}
+.fit .row>div{padding:20px 22px}
+.fit .ask{background:color-mix(in srgb,var(--accent) 14%,var(--surface));font-weight:600}
+.fit .ask small{display:block;font-weight:400;color:var(--muted);font-size:14.5px;margin-top:4px}
+.fit .did p{margin:0}
+@media(max-width:720px){.fit .row{grid-template-columns:1fr}}
+
+.job{display:grid;grid-template-columns:170px 1fr;gap:26px;padding:26px 0;border-bottom:1px solid var(--line)}
+.job:last-child{border-bottom:0}
+.job .when{color:var(--muted);font-size:15px}
+.job .where{color:var(--teal);font-weight:600;margin-bottom:8px}
+.job ul{margin:0;padding-left:19px}
+.job li{margin-bottom:7px}
+@media(max-width:700px){.job{grid-template-columns:1fr;gap:6px}}
+
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+@media(max-width:760px){.cols{grid-template-columns:1fr}}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 22px}
+.tags span{padding:6px 12px;border:1px solid var(--line);background:var(--surface);border-radius:4px;font-size:15px}
+.cols h3{margin-top:6px}
+.check{list-style:none;padding:0;margin:8px 0 0}
+.check li{padding:9px 0 9px 28px;position:relative;border-bottom:1px solid var(--line)}
+.check li::before{content:"✓";position:absolute;left:0;color:var(--teal);font-weight:700}
+.edu p{margin-bottom:14px}
+.edu small{color:var(--muted);display:block}
+
+.contact{background:var(--ink);color:var(--bg);border-top:0}
+.contact .sub{color:inherit;opacity:.8}
+.contact h2{color:var(--accent)}
+.contact .links{display:flex;flex-wrap:wrap;gap:12px 28px;font-size:19px;font-weight:500}
+.contact a{text-decoration-color:var(--accent);text-underline-offset:4px}
+footer{padding:22px 0;font-size:14px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top">Jairah Yadyadoc</a>
+  <nav aria-label="Sections"><a href="#fit">Role fit</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a class="keep" href="#contact">Contact</a></nav>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div class="grid">
+    <div>
+      <p class="role">Jairah Yadyadoc, Admin Coordinator for Customer Support</p>
+      <h1>I keep every service request moving until the job is done.</h1>
+      <p class="lead">Customer service and operations professional with 3+ years of combined customer-facing work. I answer quickly, quote and process orders accurately, coordinate the right people behind the scenes, and follow up until the client is satisfied.</p>
+      <div class="btns"><a class="btn main" href="mailto:jairyyadyadoc@gmail.com">Email Jairah</a><a class="btn" href="#fit">See how I match the role</a></div>
+    </div>
+    <aside class="ticket" aria-label="How I handle a service request">
+      <div class="t-head"><b>How I handle a request</b><span>Call or email to close-out</span></div>
+      <ol class="steps">
+        <li style="--i:0"><b>Request received</b><span>Calls and emails answered promptly and logged in Zendesk.</span></li>
+        <li style="--i:1"><b>Quote and order processed</b><span>Orders, refunds and reshipments handled to policy.</span></li>
+        <li style="--i:2"><b>Dispatch coordinated</b><span>Suppliers, partner hotels, transport and internal teams lined up.</span></li>
+        <li style="--i:3"><b>Client followed up</b><span>Progress tracked and concerns closed out.</span></li>
+      </ol>
+    </aside>
+  </div>
+  <div class="stats">
+    <div><b>20–25</b><span>support tickets handled per hour in Zendesk</span></div>
+    <div><b>200+</b><span>guests and members served with reservations and service arrangements</span></div>
+    <div><b>99%</b><span>customer satisfaction rate on 100+ weekly inquiries</span></div>
+    <div><b>60%</b><span>increase in online sales from social campaigns</span></div>
+  </div>
+</div></section>
+
+<section id="fit"><div class="wrap">
+  <h2>What the role asks, and what I’ve already done</h2>
+  <p class="sub">Each daily task of the Admin Coordinator role, matched to work from my own experience.</p>
+  <div class="fit">
+    <div class="row"><div class="ask">Respond to calls and emails, generate quotes, process orders, coordinate dispatches<small>Fast, accurate order handling</small></div>
+      <div class="did"><p>Handle 20–25 Zendesk tickets an hour on order status, shipping delays and product complaints. Process Amazon orders, policy-compliant refunds and reshipments. At Westside Resort I processed VIP and non-VIP room reservations, table bookings and complimentary theatre seats.</p></div></div>
+    <div class="row"><div class="ask">Research and identify the equipment or specialists needed<small>Matching each request to the right resource</small></div>
+      <div class="did"><p>Coordinate with overseas suppliers to troubleshoot fulfillment discrepancies. Trained in Amazon OA sourcing, with product research tools such as Keepa and SellerAmp SAS. For VIP and VVIP guests, I lined up hotels, transportation, F&amp;B and internal teams for each arrangement.</p></div></div>
+    <div class="row"><div class="ask">Courteous, informative customer support<small>Strong knowledge of available services</small></div>
+      <div class="did"><p>Resolved inquiries and complaints on events, promotions, memberships and shuttle services across phone, email, SMS, live chat, social media and the front counter, within required turnaround times. Held a 99% satisfaction rate at Fashion Friendly.</p></div></div>
+    <div class="row"><div class="ask">Collaborate to resolve delays and delivery difficulties<small>Working with teammates and partners</small></div>
+      <div class="did"><p>Work shipping delays and fulfillment problems with suppliers and teammates. At Westside Resort, I worked with Business Development, VIP Operations and Sales and with partner hotels Grand Westside and Kingsford, and prepared letters of authorization and utilization reports.</p></div></div>
+    <div class="row"><div class="ask">Follow up with clients and monitor job progress<small>Satisfaction and close-out</small></div>
+      <div class="did"><p>Log daily updates accurately in Google Sheets, prioritize follow-ups, and worked to time, customer satisfaction and quality audit targets, while driving upsell offers through the Epic Rewards Shop.</p></div></div>
+  </div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <p class="sub">Customer support, reservations and coordination roles, most recent first.</p>
+  <div class="job"><div class="when">Feb – Sep 2026</div><div><h3>Customer Service Agent</h3><p class="where">New World – Project LLC</p><ul>
+    <li>Handled 20 to 25 tickets per hour in Zendesk, resolving order status, shipping delay and product complaint inquiries with speed and accuracy.</li>
+    <li>Processed Amazon and supplier workflows: policy-compliant refunds and reshipments, plus coordination with overseas suppliers on fulfillment discrepancies.</li>
+    <li>Used DeepL and ChatGPT for multilingual support and logged daily updates in Google Sheets.</li></ul></div></div>
+  <div class="job"><div class="when">Nov 2023 – Dec 2025</div><div><h3>Guest Service Associate</h3><p class="where">Westside Resort, Parañaque</p><ul>
+    <li>Delivered multi-channel support to 200+ guests and members across phone, email, SMS, live chat, social media, mobile app and front counter.</li>
+    <li>Processed VIP and non-VIP room reservations, complimentary theatre seats via Helix Pay and outlet table reservations, coordinating with partner hotels and preparing reports on in-house guests, no-shows and unused rooms.</li>
+    <li>Coordinated end-to-end arrangements for VIP, VVIP and Joint Ventures groups with hotels, transportation, F&amp;B and internal teams.</li></ul></div></div>
+  <div class="job"><div class="when">Jan 2021 – Nov 2023</div><div><h3>Social Media Manager</h3><p class="where">Fashion Friendly, Baguio</p><ul>
+    <li>Handled 100+ customer inquiries weekly across Facebook, Instagram and TikTok by live chat, email and phone, with a 99% satisfaction rate.</li>
+    <li>Ran cross-platform Facebook and Instagram campaigns that drove a 60% increase in online sales and a 50% boost in click-through conversions.</li></ul></div></div>
+  <div class="job"><div class="when">Dec 2022 – Sep 2023</div><div><h3>F&amp;B Service Ambassador</h3><p class="where">Westside Resort, Parañaque</p><ul>
+    <li>Welcomed and assisted 300+ restaurant and gaming-area guests, managing seating, reservations and menus.</li>
+    <li>Processed bills and payments accurately and promptly addressed guest requests and concerns.</li></ul></div></div>
+  <div class="job"><div class="when">May – Nov 2022</div><div><h3>Casino Dealer</h3><p class="where">Solaire Resort &amp; Casino, Parañaque</p><ul>
+    <li>Ran games with accurate procedures and careful handling of cards and chips, while keeping a courteous, welcoming manner with guests.</li></ul></div></div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <div class="cols">
+    <div>
+      <h2>Skills and tools</h2>
+      <h3>Service and coordination</h3>
+      <div class="tags"><span>Inquiry management</span><span>Order and shipping inquiries</span><span>Returns, refunds and exchanges</span><span>Complaint resolution</span><span>Cross-department coordination</span><span>Follow-ups and prioritization</span><span>Data entry and records</span><span>Professional English</span></div>
+      <h3>Software</h3>
+      <div class="tags"><span>Zendesk</span><span>Gorgias</span><span>Shopify</span><span>Skio</span><span>Keepa</span><span>SellerAmp SAS</span><span>Slack</span><span>Notion</span><span>Asana</span><span>Google Workspace</span><span>Microsoft Office</span><span>ChatGPT</span><span>Claude</span><span>Gemini</span><span>DeepL</span><span>Canva</span><span>Facebook Ads</span></div>
+    </div>
+    <div>
+      <h2>Qualifications, checked</h2>
+      <ul class="check">
+        <li>5+ years in customer service, hospitality and e-commerce support</li>
+        <li>Service-first, with a 99% satisfaction rate</li>
+        <li>Quick to learn new systems, from ticketing to supplier workflows</li>
+        <li>Personable and guest-facing, with a hospitality degree</li>
+        <li>Team-oriented across sales, operations and partners</li>
+        <li>Clear written and verbal communication in English</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="education"><div class="wrap"><div class="cols edu">
+  <div><h2>Education</h2>
+    <p><b>BS in Hospitality Management</b>, International Hotel Business Operations<small>University of Baguio, 2018 – 2022</small></p>
+    <p><b>Travel and Tourism Management</b><small>University of the Cordilleras, 2016 – 2018</small></p></div>
+  <div><h2>Training</h2>
+    <ul class="check"><li>Property Management Masterclass, Skillsphere</li><li>Amazon OA Sourcing Qualification Programme, Recruitsmart</li><li>Facebook Business Management and Basic Facebook Ads</li><li>Front Office Services, Customer Service, Tour Guide Services and Housekeeping, TESDA</li></ul></div>
+</div></div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <h2>Let’s talk about the role</h2>
+  <p class="sub">I’d be glad to walk you through how my experience fits your dispatch and account coordination needs.</p>
+  <div class="links"><a href="mailto:jairyyadyadoc@gmail.com">jairyyadyadoc@gmail.com</a><a href="tel:+639690728971">+63 969 072 8971</a><span>Baguio City, Philippines</span></div>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 Jairah Yadyadoc</div></footer>
+</body>
+</html>
